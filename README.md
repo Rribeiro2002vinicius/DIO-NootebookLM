@@ -1,33 +1,38 @@
 # DIO-NootebookLM
 
-**Objetivos: Criar um ambiente para retirada de dúvidas para quem está iniciando na análise de dados, incluindo as tendências de mercado e o contexto atual.**
+## Objetivos: Criar um ambiente para retirada de dúvidas para quem está iniciando na análise de dados, incluindo as tendências de mercado e o contexto atual.
+
+**Fontes**:
+https://www.youtube.com/watch?v=u8n2lN3c9lI
+
+---
 
 **Comando: Trace uma estratégia para alguém que quer se tornar um analista de dados junior em 6 meses de forma que ele tenha um conhecimento para atender as espectativas do mercado de trabalho. Estruture a resposta em tópicos e subtópicos numerdados e use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.**
 
-Resposta:
-1. Meses 1 a 3 Desenvolvimento de habilidades técnicas de base.
+# Resposta:
+## 1. Meses 1 a 3 Desenvolvimento de habilidades técnicas de base.
 
-  1.1 Estudo do Excel focado no mercado de trabalho. Inicie aprendendo fórmulas essenciais como procv e somase nas primeiras duas semanas. Dedique a terceira semana para tabelas dinamicas e a quarta para gráficos e visualização de dados.
+ ### 1.1 Estudo do Excel focado no mercado de trabalho. Inicie aprendendo fórmulas essenciais como procv e somase nas primeiras duas semanas. Dedique a terceira semana para tabelas dinamicas e a quarta para gráficos e visualização de dados.
 
-  1.2 Domínio do Power BI para inteligencia de negocio. Aprenda a conectar fontes de dados e realizar o tratamento de dados. Estude formulas dax e a criacao de dashboards interativos para compartilhar analises.
+ ### 1.2 Domínio do Power BI para inteligencia de negocio. Aprenda a conectar fontes de dados e realizar o tratamento de dados. Estude formulas dax e a criacao de dashboards interativos para compartilhar analises.
 
-  1.3 Aprendizado de SQL para bancos de dados relacionais. Foque em comandos de nivel intermediario como select e joins para extrair dados. Saiba buscar e filtrar as informacoes dos bancos de dados de forma eficiente.
+ ### 1.3 Aprendizado de SQL para bancos de dados relacionais. Foque em comandos de nivel intermediario como select e joins para extrair dados. Saiba buscar e filtrar as informacoes dos bancos de dados de forma eficiente.
 
-2. Mes 4 Criacao de projetos e portfolio estrategico.
+## 2. Mes 4 Criacao de projetos e portfolio estrategico.
    
-  2.1 Desenvolvimento de projetos praticos. Construa de tres a quatro projetos que resolvam problemas reais de negocio. Utilize bases de dados gratuitas de plataformas como o kaggle para praticar analises.
+ ### 2.1 Desenvolvimento de projetos praticos. Construa de tres a quatro projetos que resolvam problemas reais de negocio. Utilize bases de dados gratuitas de plataformas como o kaggle para praticar analises.
 
-  2.2 Integracao de ferramentas nos projetos. Tente combinar o uso de sql com power bi ou excel para mostrar versatilidade. Defina perguntas claras de negocio para guiar o objetivo da analise.
+ ### 2.2 Integracao de ferramentas nos projetos. Tente combinar o uso de sql com power bi ou excel para mostrar versatilidade. Defina perguntas claras de negocio para guiar o objetivo da analise.
 
-  2.3 Documentacao e apresentacao profissional. Hospede seus projetos no github e mantenha uma descricao detalhada dos resultados. Use o linkedin para destacar seus projetos e aumentar sua visibilidade.
+ ### 2.3 Documentacao e apresentacao profissional. Hospede seus projetos no github e mantenha uma descricao detalhada dos resultados. Use o linkedin para destacar seus projetos e aumentar sua visibilidade.
 
-3. Meses 5 a 6 Candidaturas e inteligencia artificial.
+## 3. Meses 5 a 6 Candidaturas e inteligencia artificial.
    
-  3.1 Processo de busca de vagas e networking. Atualize seu curriculo e busque oportunidades de nivel junior. Nao espere aprender absolutamente tudo para iniciar as suas candidaturas.
+ ### 3.1 Processo de busca de vagas e networking. Atualize seu curriculo e busque oportunidades de nivel junior. Nao espere aprender absolutamente tudo para iniciar as suas candidaturas.
 
-  3.2 Preparacao para testes tecnicos e entrevistas. Pratique a resolucao de problemas reais para o processo seletivo. Mostre como voce transforma dados brutos em conhecimento acionavel.
+###  3.2 Preparacao para testes tecnicos e entrevistas. Pratique a resolucao de problemas reais para o processo seletivo. Mostre como voce transforma dados brutos em conhecimento acionavel.
 
-  3.3 Uso da inteligencia artificial como diferencial. Utilize ferramentas de ia para acelerar o trabalho apos consolidar a base tecnica. A ia funciona como um copiloto para gerar insights e automatizar tarefas.
+ ### 3.3 Uso da inteligencia artificial como diferencial. Utilize ferramentas de ia para acelerar o trabalho apos consolidar a base tecnica. A ia funciona como um copiloto para gerar insights e automatizar tarefas.
 
   **OBSERVAÇÕES: Encontrei dificuldades na formatação do texto, para resolver precisei ser mais detalhista tanto na forma que o texto iria ser divida para melhor entendimento quanto nos caracteres usados, pois quando passado para o github o texto do nootebookLM possuia marcações que tornava inviável de ser colado no README.**  
 
@@ -125,5 +130,4 @@ Resposta:
 
   ---
 
-  
   
