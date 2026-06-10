@@ -2,12 +2,7 @@
 
 ## Objetivos: Criar um ambiente para retirada de dúvidas para quem está iniciando na análise de dados, incluindo as tendências de mercado e o contexto atual.
 
-**Fontes**:
-https://www.youtube.com/watch?v=u8n2lN3c9lI
-
----
-
-# Comando: Trace uma estratégia para alguém que quer se tornar um analista de dados junior em 6 meses de forma que ele tenha um conhecimento para atender as espectativas do mercado de trabalho. Estruture a resposta em tópicos e subtópicos numerdados e use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
+## Comando: Trace uma estratégia para alguém que quer se tornar um analista de dados junior em 6 meses de forma que ele tenha um conhecimento para atender as espectativas do mercado de trabalho. Estruture a resposta em tópicos e subtópicos numerdados e use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
 
 ## Resposta:
 ### 1. Meses 1 a 3: Desenvolvimento de habilidades técnicas de base.
@@ -18,7 +13,7 @@ https://www.youtube.com/watch?v=u8n2lN3c9lI
 
   1.3 Aprendizado de SQL para bancos de dados relacionais. Foque em comandos de nível intermediário como select e joins para extrair dados. Saiba buscar e filtrar as informações dos bancos de dados de forma eficiente.
 
-### 2. Mes 4: Criação de projetos e portfólio estratégico.
+### 2. Mês 4: Criação de projetos e portfólio estratégico.
    
   2.1 Desenvolvimento de projetos práticos. Construa de três a quatro projetos que resolvam problemas reais de negócio. Utilize bases de dados gratuitas de plataformas como o kaggle para praticar análises.
 
@@ -38,7 +33,7 @@ https://www.youtube.com/watch?v=u8n2lN3c9lI
 
   ---
 
-# Comando: Quais projetos para um portifólio vencedor são os mais valorizados no mercado de trabalho e quais habilidades são necessarias para cria-los. Estruture a resposta em tópicos e subtópicos numerdados e use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
+## Comando: Quais projetos para um portifólio vencedor são os mais valorizados no mercado de trabalho e quais habilidades são necessarias para cria-los. Estruture a resposta em tópicos e subtópicos numerdados e use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
 
 ## Resposta:
 ### 1. Projetos estratégicos para o portifólio.
@@ -75,17 +70,17 @@ https://www.youtube.com/watch?v=u8n2lN3c9lI
 
 ---
 
-# Comando: Qual o salário médio de um analista de dados considerando a progressão de carreira? Estrute a resposta da seguinte forma: 1-3 anos: 3.000 - 5.000. se puder leve em conta também a diferença entre o salário de grandes e pequenas empresas. Use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
+## Comando: Qual o salário médio de um analista de dados considerando a progressão de carreira? Estrute a resposta da seguinte forma: 1-3 anos: 3.000 - 5.000. se puder leve em conta também a diferença entre o salário de grandes e pequenas empresas. Use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
 
 
 ## Resposta: 
- 1. Progressão salarial por tempo de carreira.
+ ### 1. Progressão salarial por tempo de carreira.
    
-  1.1 1-3 anos: 3.000 - 5.000. Profissionais de nivel junior podem alcançar salários de ate 7.000 reais dependendo da empresa.
+1-3 anos: 3.000 - 5.000. Profissionais de nivel junior podem alcançar salários de ate 7.000 reais dependendo da empresa.
 
-  1.2 3-5 anos: 7.000 - 9.000. Esta e a faixa média para o nível pleno que possui automômia para realizar análises complexas.
+3-5 anos: 7.000 - 9.000. Esta e a faixa média para o nível pleno que possui automômia para realizar análises complexas.
 
-  1.3 Mais de 5 anos: 10.000 - 12.000. Valores médios praticados para o nível senior que atua com liderança técnica e estrategia.
+Mais de 5 anos: 10.000 - 12.000. Valores médios praticados para o nível senior que atua com liderança técnica e estrategia.
 
 ### 2. Variações por porte de empresa e setor.
    
@@ -97,7 +92,7 @@ https://www.youtube.com/watch?v=u8n2lN3c9lI
 
 ---
 
-# Comando: Quais são as tendências futuras do mercado de analise de dados e como se preparar para ela. Use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
+## Comando: Quais são as tendências futuras do mercado de analise de dados e como se preparar para ela. Use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço.
 
 ## Resposta: 
 ### 1. Principais tendências tecnologicas de dados.
@@ -119,4 +114,51 @@ https://www.youtube.com/watch?v=u8n2lN3c9lI
 
   ---
 
+# Resumo
+
+  Percebe-se que para entrar na carreira da análise de dados o seu aprendizado tem que ser pautado em três pilares essenciais: o aprendizado de habilidades técnicas ( Excel, SQL e Power BI ), a criação de um portifólio com projetos relevantes e o aprofundamento posterior em Inteligência artificial e python para atender ás novas tendências de mercado. 
+  Na criação de projetos é necessário que os projetos sejam relevantes como a exploração de dados EDA, a criação de dashboards interativos, projetos com integração de ferramentas e análise preditiva para a previsão de resultados e demandas futuras, também é importante que o analista utilize ferramentas como o SQL em conjunto com o Excel e Power BI nos seus projetos.
+  O salário inicial de um analista de dados é em torno de R$ 3.000,00, mas pode chegar até R$ 12.000,00 quando atinge o nível sênior.
+  Já para as tendências futuras do mercado é esperado do colaborador o domínio da IA generativa, a integração de IA em plataformas de Power BI, e a expansão da computação em nuvem com AWS e Google Cloud, e claro o entendimento dessas ferramentas como uma forma de aumentar a produtividade e não como uma forma de automatizar o trabalho como um todo.
   
+---
+
+# Prompts 
+
+**O prompt "Estruture a resposta em tópicos e subtópicos numerdados e use apenas formato de texto simples com números, letras e ponto final. tanto os tópicos quanto os subtópicos devem estar visivelmente separados por espaço." se mostrou muito relevante para a formatação de um texto de forma mais simples e compatível com outros aplicativos, além de manter o texto separado dando uma sensação de um texto mais organizado.**
+
+---
+
+#Fontes:
+
+1.https://www.youtube.com/watch?v=u8n2lN3c9lI
+
+2.https://somostera.com/blog/analista-de-dados-guia-completo-da-profissao-2026
+
+3.https://blog.dsacademy.com.br/desvendando-a-profissao-como-e-o-dia-a-dia-de-um-analista-de-dados/
+
+4.https://www.insper.edu.br/pt/conteudos/tecnologia/analista-de-dados
+
+5.https://www.youtube.com/watch?v=HNd9AeXOcF4  
+
+---
+
+  # Glossário 
+
+  Análise Preditiva: Uso de dados históricos e modelos estatísticos para prever resultados e demandas futuras.
+
+  Análises Ad hoc: Demandas urgentes e pontuais de análise que surgem fora do planejamento regular de trabalho.
+
+  Churn: Métrica que indica a taxa de perda de clientes ou o cancelamento de serviçoos em um determinado período.
+
+  Data Wrangling: Termo utilizado para a preparação e transformação manual de dados para o formato ideal de análise.
+
+  DAX: Sigla para expressõe de análise de dados que são as fórmulas de cálculo utilizadas no power bi.
+
+  ETL: Sigla para extrair transformar e carregar os dados de diferentes fontes para um ambiente de análise.
+
+  KPI: Sigla para indicadores chave de desempenho que medem o sucesso das metas de uma empresa.
+
+  Pandas e Numpy: Principais bibliotecas da linguagem python focadas em manipulação e cálculos numéricos de dados.
+
+  Stakeholders: Partes interessadas no projeto como gestores e diretores que utilizam os resultados das análises.
